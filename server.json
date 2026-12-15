@@ -3,16 +3,16 @@
   "name": "io.github.bgdnkor/url-to-markdown-mcp",
   "title": "URL to Clean Markdown MCP",
   "description": "Convert public web pages into clean LLM-ready Markdown & structured metadata with SSRF protection",
-  "websiteUrl": "https://bgdnkor.github.io/ai-readiness-seo-auditor/",
+  "websiteUrl": "https://github.com/bgdnkor/url-to-markdown-mcp",
   "repository": {
     "url": "https://github.com/bgdnkor/url-to-markdown-mcp",
     "source": "github"
   },
-  "version": "1.0.0",
+  "version": "1.0.1",
   "packages": [
     {
       "registryType": "oci",
-      "identifier": "ghcr.io/bgdnkor/url-to-markdown-mcp:1.0.0",
+      "identifier": "ghcr.io/bgdnkor/url-to-markdown-mcp:1.0.1",
       "transport": {
         "type": "stdio"
       }
